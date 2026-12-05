@@ -18,6 +18,8 @@ const runtimeFiles = [
   'dia-e-noite/astronomy.js', 'dia-e-noite/vendor/three.min.js', 'dia-e-noite/vendor/THREE-LICENSE.txt',
   'dia-e-noite/audio/manifest.json',
   'fono-do-leo/index.html', 'fono-do-leo/sw.js',
+  'dinofala/index.html', 'dinofala/privacidade/index.html',
+  'dinofala/estilo.css', 'dinofala/icone.png',
   'assets/narration-player.js',
   'assets/narration/manifest.json', 'assets/narration/manifest.js',
   ...Array.from({ length: 100 }, (_, index) =>

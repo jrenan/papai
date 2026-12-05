@@ -36,6 +36,10 @@ try {
   assert.ok(files.includes('CNAME'));
   assert.ok(files.includes('fono-do-leo/index.html'));
   assert.ok(files.includes('fono-do-leo/sw.js'));
+  assert.deepEqual(files.filter(file => file.startsWith('dinofala/')), [
+    'dinofala/estilo.css', 'dinofala/icone.png',
+    'dinofala/index.html', 'dinofala/privacidade/index.html',
+  ]);
   assert.ok(files.includes('assets/narration/manifest.json'));
   assert.ok(files.includes('assets/narration/manifest.js'));
   assert.ok(files.includes('assets/narration/clip-0123_abcd.mp3'));
@@ -48,7 +52,7 @@ try {
   }
   assert.equal(fs.existsSync(path.join(output, 'README.md')), false);
   assert.equal(fs.existsSync(path.join(output, 'assets/narration-script.json')), false);
-  assert.equal(fs.existsSync(path.join(output, 'DinoFala')), false);
+  assert.equal(fs.existsSync(path.join(output, 'DinoFala/Resources')), false);
   assert.throws(() => packagePages(source, output), /empty or absent/);
   assert.throws(() => packagePages(source, source), /must not contain/);
   assert.throws(() => packagePages(source, temporary), /must not contain/);
